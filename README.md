@@ -7,6 +7,10 @@ python3 script/lift_feat_onnx_extract.py image.jpg
 python3 script/lift_feat_onnx_matching.py image1.jpg image2.jpg
 ```
 
+## Pre-built FBoW Vocabulary
+
+A pre-built FBoW vocabulary (`liftfeat.fbow`) generated from LiftFeat descriptors is [here](https://github.com/ymd-stella/liftfeat_onnx/releases/download/v1.0.0/liftfeat.fbow).
+
 ## License
 
 This project is licensed under the [Apache License 2.0](LICENSE).
